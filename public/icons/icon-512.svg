@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="WalkTransit icon">
+  <rect width="512" height="512" rx="112" fill="#c6ff46"/>
+  <path d="M128 352c53-75 112-112 173-112 35 0 63 11 83 32" fill="none" stroke="#1f2a24" stroke-width="42" stroke-linecap="round"/>
+  <circle cx="203" cy="160" r="45" fill="#1f2a24"/>
+  <path d="M240 208l-51 88 61 32 48 91" fill="none" stroke="#1f2a24" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
